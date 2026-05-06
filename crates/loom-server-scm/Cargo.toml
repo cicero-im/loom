@@ -10,7 +10,7 @@ license.workspace = true
 
 [dependencies]
 chrono = { workspace = true }
-gix = { version = "0.68", default-features = false, features = ["blocking-network-client", "worktree-mutation"] }
+gix = { version = "0.71", default-features = false, features = ["blocking-network-client", "worktree-mutation"] }
 loom-common-secret = { path = "../loom-common-secret" }
 loom-server-db = { path = "../loom-server-db" }
 serde = { workspace = true }
